@@ -1,0 +1,7 @@
+# Python / uv
+.venv/
+__pycache__/
+*.pyc
+
+# trained checkpoints (re-create with: uv run python v3.py)
+*.pt
